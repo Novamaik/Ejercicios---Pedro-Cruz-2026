@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char opcion[20];
+
+    printf("Escriba continuar o finalizar: ");
+    scanf("%19s", opcion);
+    if(strcmp(opcion,"continuar")==0){
+        printf("CONTINUAR\n");
+    }
+
+    else if (strcmp(opcion, "finalizar") == 0) {
+        printf("FINALIZAR\n");
+    }
+    else {
+        printf("ERROR: Opcion incorrecta\n");
+    }
+
+    return 0;
+}
